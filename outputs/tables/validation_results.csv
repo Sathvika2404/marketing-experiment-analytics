@@ -1,0 +1,12 @@
+check_name,failures,severity
+impressions loaded = raw rows,0.0,error
+conversion only on clicked impressions,0.0,error
+attribution only on converting impressions,0.0,error
+conversion without id,0.0,error
+negative cost,0.0,error
+conversion before its last impression,0.0,error
+campaign cost sums to total,0.0,error
+campaign conversions sum to total,0.0,error
+conversions touching more than one campaign (assigned to lowest id),0.0,warn
+conversion ids shared by more than one user,2910.0,warn
+campaigns with no attributed conversion,0.0,warn

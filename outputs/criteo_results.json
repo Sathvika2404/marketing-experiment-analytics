@@ -1,0 +1,241 @@
+{
+  "funnel": {
+    "impressions": 16468027.0,
+    "users": 6142256.0,
+    "campaigns": 675.0,
+    "clicks": 5947563.0,
+    "conversions": 438730.0,
+    "attributed_conversions": 237157.0,
+    "cost_units": 4829.34054091002
+  },
+  "ctr": 0.3611582006757701,
+  "conversions_per_click": 0.07376634766205924,
+  "attributed_share": 0.5405534155403096,
+  "cost_per_attributed_conversion": 0.02036347457975105,
+  "ranked_campaigns": 259,
+  "quartiles": [
+    {
+      "efficiency_quartile": 1,
+      "campaigns": 65,
+      "cost_units": 232.8154985653139,
+      "attributed_conversions": 102926.0,
+      "cost_per_attributed_conversion": 0.0022619697507463023,
+      "cost_share": 0.06012963788935192,
+      "conversion_share": 0.46560631146576914,
+      "min_campaign_cpa": 0.00040153156377729346,
+      "max_campaign_cpa": 0.008895657741811945
+    },
+    {
+      "efficiency_quartile": 2,
+      "campaigns": 65,
+      "cost_units": 1072.1823296010932,
+      "attributed_conversions": 67391.0,
+      "cost_per_attributed_conversion": 0.01590987416125437,
+      "cost_share": 0.2769142760149585,
+      "conversion_share": 0.30485664395769435,
+      "min_campaign_cpa": 0.010300944204703335,
+      "max_campaign_cpa": 0.02468609558538798
+    },
+    {
+      "efficiency_quartile": 3,
+      "campaigns": 65,
+      "cost_units": 1041.302375040309,
+      "attributed_conversions": 28925.0,
+      "cost_per_attributed_conversion": 0.03600008211029591,
+      "cost_share": 0.2689388598711802,
+      "conversion_share": 0.13084801273873825,
+      "min_campaign_cpa": 0.025032490946411367,
+      "max_campaign_cpa": 0.0457943389719643
+    },
+    {
+      "efficiency_quartile": 4,
+      "campaigns": 64,
+      "cost_units": 1525.5923731918208,
+      "attributed_conversions": 21816.0,
+      "cost_per_attributed_conversion": 0.06992997676896869,
+      "cost_share": 0.39401722622450935,
+      "conversion_share": 0.09868903183779823,
+      "min_campaign_cpa": 0.046907462312544154,
+      "max_campaign_cpa": 0.1766541890891102
+    }
+  ],
+  "q4_to_q1_cpa_ratio": 30.915522520093983,
+  "top10pct_campaign_cost_share": 0.585846867027453,
+  "frequency": [
+    {
+      "frequency_band": "01",
+      "user_campaign_pairs": 4900078,
+      "impressions": 4900078.0,
+      "conversion_rate": 0.016202191067162603,
+      "ctr": 0.2719785276887429,
+      "cost_units": 647.1812451957735,
+      "cost_per_attributed_user": 0.015995581937611802
+    },
+    {
+      "frequency_band": "02",
+      "user_campaign_pairs": 1344108,
+      "impressions": 2688216.0,
+      "conversion_rate": 0.04356867156508257,
+      "ctr": 0.32928120359375884,
+      "cost_units": 529.3921800769024,
+      "cost_per_attributed_user": 0.017810859606261224
+    },
+    {
+      "frequency_band": "03-05",
+      "user_campaign_pairs": 1083441,
+      "impressions": 3939334.0,
+      "conversion_rate": 0.08977323176804275,
+      "ctr": 0.37203982496497834,
+      "cost_units": 1108.343191906855,
+      "cost_per_attributed_user": 0.021690964086088324
+    },
+    {
+      "frequency_band": "06-10",
+      "user_campaign_pairs": 344814,
+      "impressions": 2538606.0,
+      "conversion_rate": 0.17264670228006984,
+      "ctr": 0.4072457985400263,
+      "cost_units": 993.4197471509096,
+      "cost_per_attributed_user": 0.029675580928154786
+    },
+    {
+      "frequency_band": "11-20",
+      "user_campaign_pairs": 114080,
+      "impressions": 1585284.0,
+      "conversion_rate": 0.27120441795231415,
+      "ctr": 0.44863685575980966,
+      "cost_units": 827.0724092328107,
+      "cost_per_attributed_user": 0.042527376040354316
+    },
+    {
+      "frequency_band": "21+",
+      "user_campaign_pairs": 26880,
+      "impressions": 816509.0,
+      "conversion_rate": 0.4114955357142857,
+      "ctr": 0.5772661908391433,
+      "cost_units": 723.9317673869543,
+      "cost_per_attributed_user": 0.08958442858395672
+    }
+  ],
+  "attribution": [
+    {
+      "clicks_before": "1",
+      "conversions": 260774,
+      "attributed": 141709.0,
+      "attributed_share": 0.5434169050595535,
+      "median_hours_from_last_click": 4.659027777777778
+    },
+    {
+      "clicks_before": "2",
+      "conversions": 77231,
+      "attributed": 40634.0,
+      "attributed_share": 0.5261358780800456,
+      "median_hours_from_last_click": 34.469722222222224
+    },
+    {
+      "clicks_before": "3",
+      "conversions": 35759,
+      "attributed": 18803.0,
+      "attributed_share": 0.5258256662658352,
+      "median_hours_from_last_click": 48.39527777777778
+    },
+    {
+      "clicks_before": "4",
+      "conversions": 19617,
+      "attributed": 10511.0,
+      "attributed_share": 0.5358107763674365,
+      "median_hours_from_last_click": 52.74916666666667
+    },
+    {
+      "clicks_before": "5+",
+      "conversions": 45349,
+      "attributed": 25500.0,
+      "attributed_share": 0.5623056737745044,
+      "median_hours_from_last_click": 47.94694444444445
+    }
+  ],
+  "time_to_convert": [
+    {
+      "lag_band": "1 under 1 hour",
+      "conversions": 170781,
+      "attributed_share": 0.8655412487337585
+    },
+    {
+      "lag_band": "2 1-24 hours",
+      "conversions": 57243,
+      "attributed_share": 0.48236465594046435
+    },
+    {
+      "lag_band": "3 1-3 days",
+      "conversions": 47462,
+      "attributed_share": 0.3564535839197674
+    },
+    {
+      "lag_band": "4 3-7 days",
+      "conversions": 50947,
+      "attributed_share": 0.31658390091663885
+    },
+    {
+      "lag_band": "5 over 7 days",
+      "conversions": 112297,
+      "attributed_share": 0.25539417793885855
+    }
+  ],
+  "validation": [
+    {
+      "check_name": "impressions loaded = raw rows",
+      "failures": 0.0,
+      "severity": "error"
+    },
+    {
+      "check_name": "conversion only on clicked impressions",
+      "failures": 0.0,
+      "severity": "error"
+    },
+    {
+      "check_name": "attribution only on converting impressions",
+      "failures": 0.0,
+      "severity": "error"
+    },
+    {
+      "check_name": "conversion without id",
+      "failures": 0.0,
+      "severity": "error"
+    },
+    {
+      "check_name": "negative cost",
+      "failures": 0.0,
+      "severity": "error"
+    },
+    {
+      "check_name": "conversion before its last impression",
+      "failures": 0.0,
+      "severity": "error"
+    },
+    {
+      "check_name": "campaign cost sums to total",
+      "failures": 0.0,
+      "severity": "error"
+    },
+    {
+      "check_name": "campaign conversions sum to total",
+      "failures": 0.0,
+      "severity": "error"
+    },
+    {
+      "check_name": "conversions touching more than one campaign (assigned to lowest id)",
+      "failures": 0.0,
+      "severity": "warn"
+    },
+    {
+      "check_name": "conversion ids shared by more than one user",
+      "failures": 2910.0,
+      "severity": "warn"
+    },
+    {
+      "check_name": "campaigns with no attributed conversion",
+      "failures": 0.0,
+      "severity": "warn"
+    }
+  ]
+}
