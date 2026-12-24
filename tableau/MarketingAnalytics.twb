@@ -1,0 +1,365 @@
+<?xml version='1.0' encoding='utf-8' ?>
+<workbook original-version='18.1' source-build='2025.2.0 (20252.25.0610.1214)' source-platform='win' version='18.1' xmlns:user='http://www.tableausoftware.com/xml/user'>
+  <preferences><preference name='ui.encoding.shelf.height' value='24' /><preference name='ui.shelf.height' value='26' /></preferences>
+  <datasources>
+    <datasource caption="ab_tests" inline='true' name='federated.ab_tests' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption="ab_tests.csv" name='textscan.ab_tests'>
+            <connection class='textscan' directory="C:/Users/DELL/portfolio-workspace/marketing-experiment-analytics/tableau/data" filename="ab_tests.csv" password='' server='' />
+          </named-connection>
+        </named-connections>
+        <relation connection='textscan.ab_tests' name="ab_tests.csv" table='[ab_tests#csv]' type='table'>
+          <columns character-set='UTF-8' header='yes' locale='en_US' separator=','>
+            <column datatype='string' name="arm" ordinal='0' /><column datatype='string' name="metric" ordinal='1' /><column datatype='integer' name="n_treat" ordinal='2' /><column datatype='integer' name="n_control" ordinal='3' /><column datatype='real' name="treat_rate" ordinal='4' /><column datatype='real' name="control_rate" ordinal='5' /><column datatype='real' name="diff" ordinal='6' /><column datatype='real' name="ci_low" ordinal='7' /><column datatype='real' name="ci_high" ordinal='8' /><column datatype='real' name="rel_lift" ordinal='9' /><column datatype='real' name="cohens_h" ordinal='10' /><column datatype='real' name="stat" ordinal='11' /><column datatype='real' name="p_value" ordinal='12' /><column datatype='real' name="mde_80" ordinal='13' /><column datatype='real' name="cohens_d" ordinal='14' /><column datatype='real' name="p_holm" ordinal='15' /><column datatype='boolean' name="significant" ordinal='16' />
+          </columns>
+        </relation>
+      </connection>
+      <column datatype='string' name='[arm]' role='dimension' type='nominal' /><column datatype='string' name='[metric]' role='dimension' type='nominal' /><column datatype='integer' name='[n_treat]' role='measure' type='quantitative' /><column datatype='integer' name='[n_control]' role='measure' type='quantitative' /><column datatype='real' name='[treat_rate]' role='measure' type='quantitative' /><column datatype='real' name='[control_rate]' role='measure' type='quantitative' /><column datatype='real' name='[diff]' role='measure' type='quantitative' /><column datatype='real' name='[ci_low]' role='measure' type='quantitative' /><column datatype='real' name='[ci_high]' role='measure' type='quantitative' /><column datatype='real' name='[rel_lift]' role='measure' type='quantitative' /><column datatype='real' name='[cohens_h]' role='measure' type='quantitative' /><column datatype='real' name='[stat]' role='measure' type='quantitative' /><column datatype='real' name='[p_value]' role='measure' type='quantitative' /><column datatype='real' name='[mde_80]' role='measure' type='quantitative' /><column datatype='real' name='[cohens_d]' role='measure' type='quantitative' /><column datatype='real' name='[p_holm]' role='measure' type='quantitative' /><column datatype='boolean' name='[significant]' role='dimension' type='nominal' /><column caption="CI width" datatype='real' name='[Calculation_ciwidth]' role='measure' type='quantitative'><calculation class='tableau' formula="[ci_high]-[ci_low]" /></column>
+    </datasource>
+    <datasource caption="ab_segment_effects" inline='true' name='federated.ab_segments' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption="ab_segment_effects.csv" name='textscan.ab_segments'>
+            <connection class='textscan' directory="C:/Users/DELL/portfolio-workspace/marketing-experiment-analytics/tableau/data" filename="ab_segment_effects.csv" password='' server='' />
+          </named-connection>
+        </named-connections>
+        <relation connection='textscan.ab_segments' name="ab_segment_effects.csv" table='[ab_segment_effects#csv]' type='table'>
+          <columns character-set='UTF-8' header='yes' locale='en_US' separator=','>
+            <column datatype='string' name="dimension" ordinal='0' /><column datatype='string' name="level" ordinal='1' /><column datatype='string' name="arm" ordinal='2' /><column datatype='integer' name="n_treat" ordinal='3' /><column datatype='integer' name="n_control" ordinal='4' /><column datatype='real' name="treat_rate" ordinal='5' /><column datatype='real' name="control_rate" ordinal='6' /><column datatype='real' name="diff" ordinal='7' /><column datatype='real' name="ci_low" ordinal='8' /><column datatype='real' name="ci_high" ordinal='9' /><column datatype='real' name="rel_lift" ordinal='10' /><column datatype='real' name="cohens_h" ordinal='11' /><column datatype='real' name="stat" ordinal='12' /><column datatype='real' name="p_value" ordinal='13' /><column datatype='real' name="p_holm" ordinal='14' /><column datatype='boolean' name="significant" ordinal='15' />
+          </columns>
+        </relation>
+      </connection>
+      <column datatype='string' name='[dimension]' role='dimension' type='nominal' /><column datatype='string' name='[level]' role='dimension' type='nominal' /><column datatype='string' name='[arm]' role='dimension' type='nominal' /><column datatype='integer' name='[n_treat]' role='measure' type='quantitative' /><column datatype='integer' name='[n_control]' role='measure' type='quantitative' /><column datatype='real' name='[treat_rate]' role='measure' type='quantitative' /><column datatype='real' name='[control_rate]' role='measure' type='quantitative' /><column datatype='real' name='[diff]' role='measure' type='quantitative' /><column datatype='real' name='[ci_low]' role='measure' type='quantitative' /><column datatype='real' name='[ci_high]' role='measure' type='quantitative' /><column datatype='real' name='[rel_lift]' role='measure' type='quantitative' /><column datatype='real' name='[cohens_h]' role='measure' type='quantitative' /><column datatype='real' name='[stat]' role='measure' type='quantitative' /><column datatype='real' name='[p_value]' role='measure' type='quantitative' /><column datatype='real' name='[p_holm]' role='measure' type='quantitative' /><column datatype='boolean' name='[significant]' role='dimension' type='nominal' />
+    </datasource>
+    <datasource caption="ab_funnel" inline='true' name='federated.ab_funnel' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption="ab_funnel.csv" name='textscan.ab_funnel'>
+            <connection class='textscan' directory="C:/Users/DELL/portfolio-workspace/marketing-experiment-analytics/tableau/data" filename="ab_funnel.csv" password='' server='' />
+          </named-connection>
+        </named-connections>
+        <relation connection='textscan.ab_funnel' name="ab_funnel.csv" table='[ab_funnel#csv]' type='table'>
+          <columns character-set='UTF-8' header='yes' locale='en_US' separator=','>
+            <column datatype='string' name="segment" ordinal='0' /><column datatype='integer' name="customers" ordinal='1' /><column datatype='integer' name="visits" ordinal='2' /><column datatype='integer' name="conversions" ordinal='3' /><column datatype='real' name="revenue" ordinal='4' /><column datatype='real' name="visit_rate" ordinal='5' /><column datatype='real' name="conversion_given_visit" ordinal='6' /><column datatype='real' name="conversion_rate" ordinal='7' /><column datatype='real' name="spend_per_customer" ordinal='8' /><column datatype='real' name="avg_order_value" ordinal='9' />
+          </columns>
+        </relation>
+      </connection>
+      <column datatype='string' name='[segment]' role='dimension' type='nominal' /><column datatype='integer' name='[customers]' role='measure' type='quantitative' /><column datatype='integer' name='[visits]' role='measure' type='quantitative' /><column datatype='integer' name='[conversions]' role='measure' type='quantitative' /><column datatype='real' name='[revenue]' role='measure' type='quantitative' /><column datatype='real' name='[visit_rate]' role='measure' type='quantitative' /><column datatype='real' name='[conversion_given_visit]' role='measure' type='quantitative' /><column datatype='real' name='[conversion_rate]' role='measure' type='quantitative' /><column datatype='real' name='[spend_per_customer]' role='measure' type='quantitative' /><column datatype='real' name='[avg_order_value]' role='measure' type='quantitative' />
+    </datasource>
+    <datasource caption="c03_efficiency_quartiles" inline='true' name='federated.quartiles' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption="c03_efficiency_quartiles.csv" name='textscan.quartiles'>
+            <connection class='textscan' directory="C:/Users/DELL/portfolio-workspace/marketing-experiment-analytics/tableau/data" filename="c03_efficiency_quartiles.csv" password='' server='' />
+          </named-connection>
+        </named-connections>
+        <relation connection='textscan.quartiles' name="c03_efficiency_quartiles.csv" table='[c03_efficiency_quartiles#csv]' type='table'>
+          <columns character-set='UTF-8' header='yes' locale='en_US' separator=','>
+            <column datatype='integer' name="efficiency_quartile" ordinal='0' /><column datatype='integer' name="campaigns" ordinal='1' /><column datatype='real' name="cost_units" ordinal='2' /><column datatype='real' name="attributed_conversions" ordinal='3' /><column datatype='real' name="cost_per_attributed_conversion" ordinal='4' /><column datatype='real' name="cost_share" ordinal='5' /><column datatype='real' name="conversion_share" ordinal='6' /><column datatype='real' name="min_campaign_cpa" ordinal='7' /><column datatype='real' name="max_campaign_cpa" ordinal='8' />
+          </columns>
+        </relation>
+      </connection>
+      <column datatype='integer' name='[efficiency_quartile]' role='dimension' type='ordinal' /><column datatype='integer' name='[campaigns]' role='measure' type='quantitative' /><column datatype='real' name='[cost_units]' role='measure' type='quantitative' /><column datatype='real' name='[attributed_conversions]' role='measure' type='quantitative' /><column datatype='real' name='[cost_per_attributed_conversion]' role='measure' type='quantitative' /><column datatype='real' name='[cost_share]' role='measure' type='quantitative' /><column datatype='real' name='[conversion_share]' role='measure' type='quantitative' /><column datatype='real' name='[min_campaign_cpa]' role='measure' type='quantitative' /><column datatype='real' name='[max_campaign_cpa]' role='measure' type='quantitative' />
+    </datasource>
+    <datasource caption="c02_campaigns" inline='true' name='federated.campaigns' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption="c02_campaigns.csv" name='textscan.campaigns'>
+            <connection class='textscan' directory="C:/Users/DELL/portfolio-workspace/marketing-experiment-analytics/tableau/data" filename="c02_campaigns.csv" password='' server='' />
+          </named-connection>
+        </named-connections>
+        <relation connection='textscan.campaigns' name="c02_campaigns.csv" table='[c02_campaigns#csv]' type='table'>
+          <columns character-set='UTF-8' header='yes' locale='en_US' separator=','>
+            <column datatype='integer' name="campaign" ordinal='0' /><column datatype='integer' name="impressions" ordinal='1' /><column datatype='integer' name="users" ordinal='2' /><column datatype='real' name="clicks" ordinal='3' /><column datatype='real' name="cost_units" ordinal='4' /><column datatype='integer' name="conversions" ordinal='5' /><column datatype='real' name="attributed_conversions" ordinal='6' /><column datatype='real' name="ctr" ordinal='7' /><column datatype='real' name="cvr_per_click" ordinal='8' /><column datatype='real' name="cost_per_click" ordinal='9' /><column datatype='real' name="cost_per_attributed_conversion" ordinal='10' /><column datatype='real' name="cost_per_1000_impressions" ordinal='11' />
+          </columns>
+        </relation>
+      </connection>
+      <column datatype='integer' name='[campaign]' role='dimension' type='ordinal' /><column datatype='integer' name='[impressions]' role='measure' type='quantitative' /><column datatype='integer' name='[users]' role='measure' type='quantitative' /><column datatype='real' name='[clicks]' role='measure' type='quantitative' /><column datatype='real' name='[cost_units]' role='measure' type='quantitative' /><column datatype='integer' name='[conversions]' role='measure' type='quantitative' /><column datatype='real' name='[attributed_conversions]' role='measure' type='quantitative' /><column datatype='real' name='[ctr]' role='measure' type='quantitative' /><column datatype='real' name='[cvr_per_click]' role='measure' type='quantitative' /><column datatype='real' name='[cost_per_click]' role='measure' type='quantitative' /><column datatype='real' name='[cost_per_attributed_conversion]' role='measure' type='quantitative' /><column datatype='real' name='[cost_per_1000_impressions]' role='measure' type='quantitative' />
+    </datasource>
+    <datasource caption="c05_frequency" inline='true' name='federated.frequency' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption="c05_frequency.csv" name='textscan.frequency'>
+            <connection class='textscan' directory="C:/Users/DELL/portfolio-workspace/marketing-experiment-analytics/tableau/data" filename="c05_frequency.csv" password='' server='' />
+          </named-connection>
+        </named-connections>
+        <relation connection='textscan.frequency' name="c05_frequency.csv" table='[c05_frequency#csv]' type='table'>
+          <columns character-set='UTF-8' header='yes' locale='en_US' separator=','>
+            <column datatype='string' name="frequency_band" ordinal='0' /><column datatype='integer' name="user_campaign_pairs" ordinal='1' /><column datatype='real' name="impressions" ordinal='2' /><column datatype='real' name="conversion_rate" ordinal='3' /><column datatype='real' name="ctr" ordinal='4' /><column datatype='real' name="cost_units" ordinal='5' /><column datatype='real' name="cost_per_attributed_user" ordinal='6' />
+          </columns>
+        </relation>
+      </connection>
+      <column datatype='string' name='[frequency_band]' role='dimension' type='nominal' /><column datatype='integer' name='[user_campaign_pairs]' role='measure' type='quantitative' /><column datatype='real' name='[impressions]' role='measure' type='quantitative' /><column datatype='real' name='[conversion_rate]' role='measure' type='quantitative' /><column datatype='real' name='[ctr]' role='measure' type='quantitative' /><column datatype='real' name='[cost_units]' role='measure' type='quantitative' /><column datatype='real' name='[cost_per_attributed_user]' role='measure' type='quantitative' />
+    </datasource>
+    <datasource caption="c08_time_to_convert" inline='true' name='federated.lag' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption="c08_time_to_convert.csv" name='textscan.lag'>
+            <connection class='textscan' directory="C:/Users/DELL/portfolio-workspace/marketing-experiment-analytics/tableau/data" filename="c08_time_to_convert.csv" password='' server='' />
+          </named-connection>
+        </named-connections>
+        <relation connection='textscan.lag' name="c08_time_to_convert.csv" table='[c08_time_to_convert#csv]' type='table'>
+          <columns character-set='UTF-8' header='yes' locale='en_US' separator=','>
+            <column datatype='string' name="lag_band" ordinal='0' /><column datatype='integer' name="conversions" ordinal='1' /><column datatype='real' name="attributed_share" ordinal='2' />
+          </columns>
+        </relation>
+      </connection>
+      <column datatype='string' name='[lag_band]' role='dimension' type='nominal' /><column datatype='integer' name='[conversions]' role='measure' type='quantitative' /><column datatype='real' name='[attributed_share]' role='measure' type='quantitative' />
+    </datasource>
+    <datasource caption="c06_daily" inline='true' name='federated.daily' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption="c06_daily.csv" name='textscan.daily'>
+            <connection class='textscan' directory="C:/Users/DELL/portfolio-workspace/marketing-experiment-analytics/tableau/data" filename="c06_daily.csv" password='' server='' />
+          </named-connection>
+        </named-connections>
+        <relation connection='textscan.daily' name="c06_daily.csv" table='[c06_daily#csv]' type='table'>
+          <columns character-set='UTF-8' header='yes' locale='en_US' separator=','>
+            <column datatype='integer' name="day_index" ordinal='0' /><column datatype='integer' name="impressions" ordinal='1' /><column datatype='real' name="clicks" ordinal='2' /><column datatype='real' name="cost_units" ordinal='3' /><column datatype='integer' name="conversions" ordinal='4' /><column datatype='real' name="attributed_conversions" ordinal='5' /><column datatype='real' name="ctr" ordinal='6' />
+          </columns>
+        </relation>
+      </connection>
+      <column datatype='integer' name='[day_index]' role='dimension' type='ordinal' /><column datatype='integer' name='[impressions]' role='measure' type='quantitative' /><column datatype='real' name='[clicks]' role='measure' type='quantitative' /><column datatype='real' name='[cost_units]' role='measure' type='quantitative' /><column datatype='integer' name='[conversions]' role='measure' type='quantitative' /><column datatype='real' name='[attributed_conversions]' role='measure' type='quantitative' /><column datatype='real' name='[ctr]' role='measure' type='quantitative' />
+    </datasource>
+  </datasources>
+  <worksheets>
+    <worksheet name="A/B conversion rate">
+      <layout-options><title><formatted-text><run bold='true' fontcolor='#1F3A5F' fontsize='12'>Conversion rate by test group (2 weeks)</run></formatted-text></title></layout-options>
+      <table>
+        <view>
+          <datasources><datasource caption="ab_funnel" name='federated.ab_funnel' /></datasources>
+          <datasource-dependencies datasource='federated.ab_funnel'>
+            <column datatype='string' name='[segment]' role='dimension' type='nominal' /><column datatype='real' name='[conversion_rate]' role='measure' type='quantitative' />
+            <column-instance column='[segment]' derivation='None' name='[none:segment:nk]' pivot='key' type='nominal' /><column-instance column='[conversion_rate]' derivation='Sum' name='[sum:conversion_rate:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          
+          
+          <aggregation value='true' />
+        </view>
+        <style></style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view><breakdown value='auto' /></view>
+            <mark class='Bar' />
+            <encodings><text column="[federated.ab_funnel].[sum:conversion_rate:qk]" /><color column="[federated.ab_funnel].[none:segment:nk]" /></encodings>
+          </pane>
+        </panes>
+        <rows>[federated.ab_funnel].[none:segment:nk]</rows>
+        <cols>[federated.ab_funnel].[sum:conversion_rate:qk]</cols>
+      </table>
+      <simple-id uuid='{60E40DA8-0C6B-5433-8025-D8D538DA657F}' />
+    </worksheet>
+    <worksheet name="A/B lift with 95% CI">
+      <layout-options><title><formatted-text><run bold='true' fontcolor='#1F3A5F' fontsize='12'>Difference vs comparison group, with 95% confidence interval (Holm-adjusted p in tooltip)</run></formatted-text></title></layout-options>
+      <table>
+        <view>
+          <datasources><datasource caption="ab_tests" name='federated.ab_tests' /></datasources>
+          <datasource-dependencies datasource='federated.ab_tests'>
+            <column datatype='string' name='[metric]' role='dimension' type='nominal' /><column datatype='string' name='[arm]' role='dimension' type='nominal' /><column datatype='real' name='[ci_low]' role='measure' type='quantitative' /><column caption="CI width" datatype='real' name='[Calculation_ciwidth]' role='measure' type='quantitative'><calculation class='tableau' formula="[ci_high]-[ci_low]" /></column><column datatype='real' name='[p_holm]' role='measure' type='quantitative' /><column datatype='real' name='[diff]' role='measure' type='quantitative' />
+            <column-instance column='[metric]' derivation='None' name='[none:metric:nk]' pivot='key' type='nominal' /><column-instance column='[arm]' derivation='None' name='[none:arm:nk]' pivot='key' type='nominal' /><column-instance column='[ci_low]' derivation='Sum' name='[sum:ci_low:qk]' pivot='key' type='quantitative' /><column-instance column='[Calculation_ciwidth]' derivation='Sum' name='[sum:Calculation_ciwidth:qk]' pivot='key' type='quantitative' /><column-instance column='[p_holm]' derivation='Sum' name='[sum:p_holm:qk]' pivot='key' type='quantitative' /><column-instance column='[diff]' derivation='Sum' name='[sum:diff:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='categorical' column="[federated.ab_tests].[none:metric:nk]"><groupfilter function='member' level='ab_tests].[none:metric:nk]' member='"conversion"' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate' /></filter>
+          
+          <aggregation value='true' />
+        </view>
+        <style></style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view><breakdown value='auto' /></view>
+            <mark class='GanttBar' />
+            <encodings><size column="[federated.ab_tests].[sum:Calculation_ciwidth:qk]" /><color column="[federated.ab_tests].[none:arm:nk]" /><tooltip column="[federated.ab_tests].[sum:p_holm:qk]" /><tooltip column="[federated.ab_tests].[sum:diff:qk]" /></encodings>
+          </pane>
+        </panes>
+        <rows>([federated.ab_tests].[none:metric:nk] / [federated.ab_tests].[none:arm:nk])</rows>
+        <cols>[federated.ab_tests].[sum:ci_low:qk]</cols>
+      </table>
+      <simple-id uuid='{9745CBB2-9CF4-54AE-B423-5B741DE04CAA}' />
+    </worksheet>
+    <worksheet name="A/B segment effects">
+      <layout-options><title><formatted-text><run bold='true' fontcolor='#1F3A5F' fontsize='12'>Conversion lift by customer segment (exploratory; colour = e-mail)</run></formatted-text></title></layout-options>
+      <table>
+        <view>
+          <datasources><datasource caption="ab_segment_effects" name='federated.ab_segments' /></datasources>
+          <datasource-dependencies datasource='federated.ab_segments'>
+            <column datatype='string' name='[dimension]' role='dimension' type='nominal' /><column datatype='string' name='[level]' role='dimension' type='nominal' /><column datatype='real' name='[diff]' role='measure' type='quantitative' /><column datatype='string' name='[arm]' role='dimension' type='nominal' /><column datatype='real' name='[p_holm]' role='measure' type='quantitative' />
+            <column-instance column='[dimension]' derivation='None' name='[none:dimension:nk]' pivot='key' type='nominal' /><column-instance column='[level]' derivation='None' name='[none:level:nk]' pivot='key' type='nominal' /><column-instance column='[diff]' derivation='Sum' name='[sum:diff:qk]' pivot='key' type='quantitative' /><column-instance column='[arm]' derivation='None' name='[none:arm:nk]' pivot='key' type='nominal' /><column-instance column='[p_holm]' derivation='Sum' name='[sum:p_holm:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          
+          
+          <aggregation value='true' />
+        </view>
+        <style></style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view><breakdown value='auto' /></view>
+            <mark class='Bar' />
+            <encodings><color column="[federated.ab_segments].[none:arm:nk]" /><tooltip column="[federated.ab_segments].[sum:p_holm:qk]" /></encodings>
+          </pane>
+        </panes>
+        <rows>([federated.ab_segments].[none:dimension:nk] / [federated.ab_segments].[none:level:nk])</rows>
+        <cols>[federated.ab_segments].[sum:diff:qk]</cols>
+      </table>
+      <simple-id uuid='{D147B553-AFBF-5653-87BF-75087E4B2CFF}' />
+    </worksheet>
+    <worksheet name="Spend vs conversions by efficiency quartile">
+      <layout-options><title><formatted-text><run bold='true' fontcolor='#1F3A5F' fontsize='12'>Share of spend vs share of attributed conversions, campaigns ranked by cost per conversion</run></formatted-text></title></layout-options>
+      <table>
+        <view>
+          <datasources><datasource caption="c03_efficiency_quartiles" name='federated.quartiles' /></datasources>
+          <datasource-dependencies datasource='federated.quartiles'>
+            <column datatype='integer' name='[efficiency_quartile]' role='dimension' type='ordinal' /><column datatype='real' name='[cost_share]' role='measure' type='quantitative' /><column datatype='real' name='[conversion_share]' role='measure' type='quantitative' />
+            <column-instance column='[efficiency_quartile]' derivation='None' name='[none:efficiency_quartile:nk]' pivot='key' type='nominal' /><column-instance column='[cost_share]' derivation='Sum' name='[sum:cost_share:qk]' pivot='key' type='quantitative' /><column-instance column='[conversion_share]' derivation='Sum' name='[sum:conversion_share:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          
+          
+          <aggregation value='true' />
+        </view>
+        <style></style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view><breakdown value='auto' /></view>
+            <mark class='Bar' />
+            <encodings></encodings>
+          </pane>
+        </panes>
+        <rows>[federated.quartiles].[none:efficiency_quartile:nk]</rows>
+        <cols>([federated.quartiles].[sum:cost_share:qk] + [federated.quartiles].[sum:conversion_share:qk])</cols>
+      </table>
+      <simple-id uuid='{FD0B92CB-7DEE-5E59-8698-9CDFC3CFCABA}' />
+    </worksheet>
+    <worksheet name="Campaign efficiency">
+      <layout-options><title><formatted-text><run bold='true' fontcolor='#1F3A5F' fontsize='12'>Each campaign: spend (cost units) vs cost per attributed conversion</run></formatted-text></title></layout-options>
+      <table>
+        <view>
+          <datasources><datasource caption="c02_campaigns" name='federated.campaigns' /></datasources>
+          <datasource-dependencies datasource='federated.campaigns'>
+            <column datatype='real' name='[cost_units]' role='measure' type='quantitative' /><column datatype='real' name='[cost_per_attributed_conversion]' role='measure' type='quantitative' /><column datatype='integer' name='[campaign]' role='dimension' type='ordinal' /><column datatype='real' name='[attributed_conversions]' role='measure' type='quantitative' />
+            <column-instance column='[cost_units]' derivation='Sum' name='[sum:cost_units:qk]' pivot='key' type='quantitative' /><column-instance column='[cost_per_attributed_conversion]' derivation='Sum' name='[sum:cost_per_attributed_conversion:qk]' pivot='key' type='quantitative' /><column-instance column='[campaign]' derivation='None' name='[none:campaign:nk]' pivot='key' type='nominal' /><column-instance column='[attributed_conversions]' derivation='Sum' name='[sum:attributed_conversions:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          
+          
+          <aggregation value='true' />
+        </view>
+        <style></style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view><breakdown value='auto' /></view>
+            <mark class='Circle' />
+            <encodings><lod column="[federated.campaigns].[none:campaign:nk]" /><size column="[federated.campaigns].[sum:attributed_conversions:qk]" /></encodings>
+          </pane>
+        </panes>
+        <rows>[federated.campaigns].[sum:cost_per_attributed_conversion:qk]</rows>
+        <cols>[federated.campaigns].[sum:cost_units:qk]</cols>
+      </table>
+      <simple-id uuid='{9E94D7E1-7959-5C1F-AE73-2340CEC67135}' />
+    </worksheet>
+    <worksheet name="Exposure frequency">
+      <layout-options><title><formatted-text><run bold='true' fontcolor='#1F3A5F' fontsize='12'>Impressions per user x campaign: conversion rate and cost per attributed user (correlational)</run></formatted-text></title></layout-options>
+      <table>
+        <view>
+          <datasources><datasource caption="c05_frequency" name='federated.frequency' /></datasources>
+          <datasource-dependencies datasource='federated.frequency'>
+            <column datatype='string' name='[frequency_band]' role='dimension' type='nominal' /><column datatype='real' name='[conversion_rate]' role='measure' type='quantitative' /><column datatype='real' name='[cost_per_attributed_user]' role='measure' type='quantitative' />
+            <column-instance column='[frequency_band]' derivation='None' name='[none:frequency_band:nk]' pivot='key' type='nominal' /><column-instance column='[conversion_rate]' derivation='Sum' name='[sum:conversion_rate:qk]' pivot='key' type='quantitative' /><column-instance column='[cost_per_attributed_user]' derivation='Sum' name='[sum:cost_per_attributed_user:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          
+          
+          <aggregation value='true' />
+        </view>
+        <style></style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view><breakdown value='auto' /></view>
+            <mark class='Bar' />
+            <encodings></encodings>
+          </pane>
+        </panes>
+        <rows>([federated.frequency].[sum:conversion_rate:qk] / [federated.frequency].[sum:cost_per_attributed_user:qk])</rows>
+        <cols>[federated.frequency].[none:frequency_band:nk]</cols>
+      </table>
+      <simple-id uuid='{AA8A9E6B-9BC9-513C-AE2D-066248697247}' />
+    </worksheet>
+    <worksheet name="Attribution by time to convert">
+      <layout-options><title><formatted-text><run bold='true' fontcolor='#1F3A5F' fontsize='12'>Share of post-click conversions credited to this channel, by time from last click</run></formatted-text></title></layout-options>
+      <table>
+        <view>
+          <datasources><datasource caption="c08_time_to_convert" name='federated.lag' /></datasources>
+          <datasource-dependencies datasource='federated.lag'>
+            <column datatype='string' name='[lag_band]' role='dimension' type='nominal' /><column datatype='real' name='[attributed_share]' role='measure' type='quantitative' /><column datatype='integer' name='[conversions]' role='measure' type='quantitative' />
+            <column-instance column='[lag_band]' derivation='None' name='[none:lag_band:nk]' pivot='key' type='nominal' /><column-instance column='[attributed_share]' derivation='Sum' name='[sum:attributed_share:qk]' pivot='key' type='quantitative' /><column-instance column='[conversions]' derivation='Sum' name='[sum:conversions:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          
+          
+          <aggregation value='true' />
+        </view>
+        <style></style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view><breakdown value='auto' /></view>
+            <mark class='Bar' />
+            <encodings><text column="[federated.lag].[sum:conversions:qk]" /></encodings>
+          </pane>
+        </panes>
+        <rows>[federated.lag].[none:lag_band:nk]</rows>
+        <cols>[federated.lag].[sum:attributed_share:qk]</cols>
+      </table>
+      <simple-id uuid='{4A7C697F-0797-5498-A028-9CC6A8E94E8B}' />
+    </worksheet>
+    <worksheet name="Daily trend">
+      <layout-options><title><formatted-text><run bold='true' fontcolor='#1F3A5F' fontsize='12'>Daily conversions and attributed conversions (day 0-30)</run></formatted-text></title></layout-options>
+      <table>
+        <view>
+          <datasources><datasource caption="c06_daily" name='federated.daily' /></datasources>
+          <datasource-dependencies datasource='federated.daily'>
+            <column datatype='integer' name='[day_index]' role='dimension' type='ordinal' /><column datatype='integer' name='[conversions]' role='measure' type='quantitative' /><column datatype='real' name='[attributed_conversions]' role='measure' type='quantitative' />
+            <column-instance column='[day_index]' derivation='None' name='[none:day_index:nk]' pivot='key' type='nominal' /><column-instance column='[conversions]' derivation='Sum' name='[sum:conversions:qk]' pivot='key' type='quantitative' /><column-instance column='[attributed_conversions]' derivation='Sum' name='[sum:attributed_conversions:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          
+          
+          <aggregation value='true' />
+        </view>
+        <style></style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view><breakdown value='auto' /></view>
+            <mark class='Line' />
+            <encodings></encodings>
+          </pane>
+        </panes>
+        <rows>([federated.daily].[sum:conversions:qk] / [federated.daily].[sum:attributed_conversions:qk])</rows>
+        <cols>[federated.daily].[none:day_index:nk]</cols>
+      </table>
+      <simple-id uuid='{31438AF1-CF25-5F7D-9AE7-BA1B81C19C10}' />
+    </worksheet>
+  </worksheets>
+  <dashboards>
+    <dashboard name="A/B Test">
+      <style />
+      <size maxheight='860' maxwidth='1400' minheight='860' minwidth='1400' sizing-mode='fixed' />
+      <zones>
+        <zone h='100000' id='1' type-v2='layout-basic' w='100000' x='0' y='0'>
+          <zone h='8000' id='2' type-v2='text' w='100000' x='0' y='0'>
+            <formatted-text><run bold='true' fontcolor='#1F3A5F' fontsize='16'>E-mail A/B test (Hillstrom, 64,000 customers, randomized)</run></formatted-text>
+          </zone>
+          <zone h='46000' id='10' name="A/B conversion rate" w='50000' x='0' y='8000' /><zone h='46000' id='11' name="A/B lift with 95% CI" w='50000' x='50000' y='8000' /><zone h='46000' id='12' name="A/B segment effects" w='50000' x='0' y='54000' />
+        </zone>
+      </zones>
+      <simple-id uuid='{BE910D29-AA39-5BD8-9928-1665B7CD9771}' />
+    </dashboard>
+    <dashboard name="Campaign Efficiency">
+      <style />
+      <size maxheight='860' maxwidth='1400' minheight='860' minwidth='1400' sizing-mode='fixed' />
+      <zones>
+        <zone h='100000' id='1' type-v2='layout-basic' w='100000' x='0' y='0'>
+          <zone h='8000' id='2' type-v2='text' w='100000' x='0' y='0'>
+            <formatted-text><run bold='true' fontcolor='#1F3A5F' fontsize='16'>Display campaign funnel and efficiency (Criteo, 16.5M impressions; cost in transformed units)</run></formatted-text>
+          </zone>
+          <zone h='46000' id='10' name="Spend vs conversions by efficiency quartile" w='50000' x='0' y='8000' /><zone h='46000' id='11' name="Campaign efficiency" w='50000' x='50000' y='8000' /><zone h='46000' id='12' name="Exposure frequency" w='50000' x='0' y='54000' /><zone h='46000' id='13' name="Attribution by time to convert" w='50000' x='50000' y='54000' />
+        </zone>
+      </zones>
+      <simple-id uuid='{8F0A2BB6-4687-5574-972D-F8DD4B0080FF}' />
+    </dashboard>
+  </dashboards>
+  <windows><window class='worksheet' name="A/B conversion rate"><cards><edge name='left'><strip size='160'><card type='pages' /><card type='filters' /><card type='marks' /></strip></edge></cards></window><window class='worksheet' name="A/B lift with 95% CI"><cards><edge name='left'><strip size='160'><card type='pages' /><card type='filters' /><card type='marks' /></strip></edge></cards></window><window class='worksheet' name="A/B segment effects"><cards><edge name='left'><strip size='160'><card type='pages' /><card type='filters' /><card type='marks' /></strip></edge></cards></window><window class='worksheet' name="Spend vs conversions by efficiency quartile"><cards><edge name='left'><strip size='160'><card type='pages' /><card type='filters' /><card type='marks' /></strip></edge></cards></window><window class='worksheet' name="Campaign efficiency"><cards><edge name='left'><strip size='160'><card type='pages' /><card type='filters' /><card type='marks' /></strip></edge></cards></window><window class='worksheet' name="Exposure frequency"><cards><edge name='left'><strip size='160'><card type='pages' /><card type='filters' /><card type='marks' /></strip></edge></cards></window><window class='worksheet' name="Attribution by time to convert"><cards><edge name='left'><strip size='160'><card type='pages' /><card type='filters' /><card type='marks' /></strip></edge></cards></window><window class='worksheet' name="Daily trend"><cards><edge name='left'><strip size='160'><card type='pages' /><card type='filters' /><card type='marks' /></strip></edge></cards></window><window class='dashboard' maximized='true' name='A/B Test' /><window class='dashboard' name='Campaign Efficiency' /></windows>
+</workbook>
