@@ -20,8 +20,8 @@ Two questions, two datasets:
   observed ROI.
 - **Display spend is concentrated where it converts worst:** the least efficient quarter of campaigns takes 39% of
   spend for 10% of attributed conversions, at 31× the cost per conversion of the best quarter.
-- **Display earns last-touch credit for only 54% of the conversions it touched**: 87% within an hour of the click,
-  26% after a week.
+- **Display is credited with only 54% of the post-click conversions it touched**: 87% of those within an hour of the
+  click, 26% of those after a week.
 - **Proposals:** roll out the Mens e-mail with a holdout, test a targeted Womens e-mail, shift display budget
   gradually, test a frequency cap, measure display with a holdout ([docs/08](docs/08_recommendations.md)).
 
