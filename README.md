@@ -49,9 +49,8 @@ python python/make_figures.py; pytest -q
 [Quality](docs/03_data_quality.md) · [Pipeline](docs/04_cleaning_transformation.md) · [Model](docs/05_data_model.md) ·
 [KPIs](docs/06_kpi_definitions.md) · [Findings](docs/07_findings.md) · [Recommendations](docs/08_recommendations.md) ·
 [Limitations](docs/09_assumptions_limitations.md) · [Testing](docs/10_testing_validation.md) ·
-[Learning package](learning/)
+[Technical decisions](docs/11_technical_decisions.md)
 
 ## Data and license
 Raw data is **not** redistributed: Hillstrom has no stated license; Criteo is CC BY-NC-SA 4.0 (aggregates derived from
-it carry the same license). See [DATA_LICENSE.md](DATA_LICENSE.md). Code: MIT. Built with AI assistance: see
-[AUTHORSHIP.md](AUTHORSHIP.md).
+it carry the same license). See [DATA_LICENSE.md](DATA_LICENSE.md). Code: MIT.

@@ -16,7 +16,7 @@ Tableau dashboard.
    - Attribution: 86.6% credited under 1 hour, 25.5% over 7 days (`c08_time_to_convert.csv`)
 4. Fix formatting (percent formats, colours, sort orders) in Tableau, save, then
    File → Export Packaged Workbook as `MarketingAnalytics.twbx` and publish to Tableau Public if wanted.
-5. Save screenshots of both dashboards to `tableau/screenshots/` and update `AUTHORSHIP.md`.
+5. Save screenshots of both dashboards to `tableau/screenshots/`.
 
 ## Build it by hand (recommended practice)
 Connect to the CSVs in `data/` (Text file), then recreate each worksheet listed in `build_twb.py`: field on Rows,
